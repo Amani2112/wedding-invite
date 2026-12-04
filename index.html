@@ -6,10 +6,15 @@
   <title>TK &amp; VK — Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Reusable flourish -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="flourish" viewBox="0 0 34 12"><ellipse cx="11" cy="6" rx="8" ry="4.5"/><ellipse cx="23" cy="6" rx="8" ry="4.5"/></symbol>
+  </svg>
+
   <!-- Envelope Cover -->
   <div class="cover" id="cover">
     <div class="cover__inner">
@@ -36,62 +41,86 @@
   </div>
 
   <main class="invite-card">
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero reveal">
       <div class="hero-text">
-        <p class="eyebrow">THE WEDDING RECEPTION OF</p>
-        <h1 class="couple-names">TK &amp; VK</h1>
-        <p class="hero-date">Tuesday, December 29, 2026</p>
-        <p class="hero-venue">Grand Auditorium · Kozhikode</p>
+        <p class="eyebrow">The wedding reception of</p>
+        <h1 class="couple-names">TK<br />&amp;<br />VK</h1>
+        <p class="hero-date">Tuesday · 29 December 2026</p>
+        <p class="hero-venue">Grand Auditorium, Kozhikode</p>
       </div>
       <div class="hero-photo">
-        <img src="assets/photo1.jpg" alt="Couple Portrait" class="arch-img" />
+        <img src="assets/photo1.jpg" alt="Couple portrait" class="arch-img" />
       </div>
     </section>
 
-    <hr class="divider reveal" />
-
-    <!-- Formal Invitation -->
+    <!-- Formal invitation -->
     <section class="section reveal">
-      <p class="eyebrow">INVITATION</p>
-      <p class="invite-body">
-        Together with their parents,<br />
-        <strong>Mr. Jamal TK &amp; Mrs. [Name]</strong> and <strong>Mr. Kunjappu &amp; Mrs. Kalyani</strong>,<br />
-        cordially invite you and your family to grace the joyous occasion of their wedding celebrations.
-      </p>
-    </section>
-
-    <hr class="divider reveal" />
-
-    <!-- Celebrations & Schedule -->
-    <section class="section events-grid reveal">
-      <div class="event-box">
-        <p class="eyebrow">THE RECEPTION</p>
-        <h2>Evening Celebration</h2>
-        <p><strong>Tuesday, Dec 29, 2026</strong><br />5:00 PM – 9:00 PM</p>
-        <p class="address">Grand Auditorium, Kallai Road, Kozhikode</p>
-        <div class="btn-row">
-          <a href="https://maps.google.com/?q=Kozhikode" target="_blank" rel="noopener" class="btn">VIEW MAP</a>
-          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+Reception&dates=20261229T113000Z/20261229T153000Z&location=Kozhikode" target="_blank" rel="noopener" class="btn btn-outline">GOOGLE CALENDAR</a>
-        </div>
-      </div>
-
-      <div class="event-box">
-        <p class="eyebrow">THE WEDDING</p>
-        <h2>Muhurtham Ceremony</h2>
-        <p><strong>Thursday, Dec 31, 2026</strong><br />10:30 AM – 11:30 AM</p>
-        <p class="address">Traditional Convention Center, Malappuram</p>
-        <div class="btn-row">
-          <a href="https://maps.google.com/?q=Malappuram" target="_blank" rel="noopener" class="btn">VIEW MAP</a>
-        </div>
+      <div class="invite-frame">
+        <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+        <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+        <p class="invite-body">
+          <strong>Mr. Jamal TK &amp; Mrs. [Name]</strong><br />
+          <strong>Mr. Kunjappu &amp; Mrs. Kalyani</strong>
+        </p>
+        <div class="ornament"><svg><use href="#flourish"/></svg></div>
+        <p class="invite-body">
+          Cordially invite your esteemed presence<br />
+          with family on the auspicious occasion<br />
+          of the wedding celebrations of
+        </p>
+        <p class="invite-names">TK<span class="invite-with">with</span>VK</p>
       </div>
     </section>
 
-    <hr class="divider reveal" />
+    <!-- Celebrations -->
+    <section class="section reveal">
+      <p class="eyebrow">Save the dates</p>
+      <h2 class="section-title">The Celebrations</h2>
+      <div class="ornament"><svg><use href="#flourish"/></svg></div>
+
+      <div class="events-grid">
+        <div class="event-box">
+          <p class="eyebrow">The reception</p>
+          <p class="event-day">Tuesday</p>
+          <div class="event-date"><small>DECEMBER</small><b>29</b><small>2026</small></div>
+          <p class="event-time">5 PM TO 9 PM</p>
+          <p class="event-place">Grand Auditorium</p>
+          <p class="address">Kallai Road, Kozhikode</p>
+          <div class="btn-row">
+            <a href="https://maps.google.com/?q=Kozhikode" target="_blank" rel="noopener" class="btn">VIEW MAP</a>
+            <p class="cal-label">Add to calendar</p>
+            <p class="cal-links">
+              <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+Reception&dates=20261229T113000Z/20261229T153000Z&location=Kozhikode" target="_blank" rel="noopener">Google</a>
+              &nbsp;·&nbsp;
+              <a download="reception.ics" href="data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ADTSTART:20261229T113000Z%0ADTEND:20261229T153000Z%0ASUMMARY:Wedding Reception%0ALOCATION:Kozhikode%0AEND:VEVENT%0AEND:VCALENDAR">Apple / Outlook</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="event-box">
+          <p class="eyebrow">The wedding</p>
+          <p class="event-day">Thursday</p>
+          <div class="event-date"><small>DECEMBER</small><b>31</b><small>2026</small></div>
+          <p class="event-time">10:30 AM TO 11:30 AM</p>
+          <p class="event-place">Traditional Convention Center</p>
+          <p class="address">Malappuram</p>
+          <div class="btn-row">
+            <a href="https://maps.google.com/?q=Malappuram" target="_blank" rel="noopener" class="btn">VIEW MAP</a>
+            <p class="cal-label">Add to calendar</p>
+            <p class="cal-links">
+              <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding&dates=20261231T050000Z/20261231T060000Z&location=Malappuram" target="_blank" rel="noopener">Google</a>
+              &nbsp;·&nbsp;
+              <a download="wedding.ics" href="data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ADTSTART:20261231T050000Z%0ADTEND:20261231T060000Z%0ASUMMARY:Wedding%0ALOCATION:Malappuram%0AEND:VEVENT%0AEND:VCALENDAR">Apple / Outlook</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- Countdown -->
     <section class="section reveal">
-      <p class="eyebrow">COUNTING DOWN TO THE CELEBRATION</p>
+      <p class="eyebrow">Counting down to the celebration</p>
       <div class="countdown" id="countdown">
         <div class="time-box"><span id="days">00</span><small>DAYS</small></div>
         <div class="time-box"><span id="hours">00</span><small>HOURS</small></div>
@@ -100,18 +129,27 @@
       </div>
     </section>
 
-    <hr class="divider reveal" />
-
-    <!-- Closing & Credits -->
+    <!-- Closing -->
     <section class="section closing reveal">
-      <img src="assets/photo2.jpg" alt="Couple Together" class="arch-img small-arch" />
-      <p class="quote">"Two hearts, one journey — we can't wait to celebrate with you."</p>
-      <p class="eyebrow">WITH BEST COMPLIMENTS FROM</p>
+      <img src="assets/photo2.jpg" alt="Couple together" class="arch-img small-arch" />
+      <p class="quote">And so, our forever begins</p>
+      <p class="invite-body"><em>Your presence and blessings<br />will make our day complete</em></p>
+
+      <div style="height:48px"></div>
+      <p class="eyebrow">With best compliments from</p>
       <p class="family-list">Relatives &amp; Friends</p>
-      <p class="contacts">
-        RSVP / Contact: <a href="tel:+919000000000">+91 90000 00000</a>
-      </p>
-      <div class="monogram">TK &amp; VK</div>
+      <div class="ornament"><svg><use href="#flourish"/></svg></div>
+
+      <div style="height:24px"></div>
+      <p class="eyebrow">Contact</p>
+      <p class="contact-name">[Contact name]</p>
+      <div class="pills">
+        <a class="pill" href="tel:+919000000000">00000 00000</a>
+        <a class="pill" href="tel:+919000000001">00000 00001</a>
+      </div>
+
+      <div class="seal-mini">TK&amp;VK</div>
+      <p class="monogram">TK &amp; VK</p>
       <p class="footer-dates">29 · 12 · 2026 — 31 · 12 · 2026</p>
     </section>
   </main>
