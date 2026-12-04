@@ -3,107 +3,121 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Basim &amp; Shahada— Wedding Invitation</title>
+  <title>Basim &amp; Shahada — Wedding Ceremony</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Reusable flourish -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="flourish" viewBox="0 0 34 12"><ellipse cx="11" cy="6" rx="8" ry="4.5"/><ellipse cx="23" cy="6" rx="8" ry="4.5"/></symbol>
-  </svg>
-
   <!-- Envelope Cover -->
   <div class="cover" id="cover">
     <div class="cover__inner">
-      <p class="eyebrow cover__eyebrow">You are invited</p>
-
-      <button class="envelope" id="open" type="button" aria-label="Open the invitation">
+      <p class="eyebrow">You Are Cordially Invited</p>
+      <button type="button" class="envelope" id="openEnvelope" aria-label="Open wedding invitation">
         <span class="envelope__back"></span>
         <span class="envelope__letter">
-          <span class="letter__names">Basim <em>&amp;</em> Shahada</span>
+          <span class="letter__names">Basim &amp; Shahada</span>
           <span class="letter__date">04 · 01 · 2027</span>
         </span>
         <span class="envelope__front">
           <span class="fold fold--l"></span>
           <span class="fold fold--r"></span>
-          <span class="fold-shadow"><span class="fold fold--b"></span></span>
+          <span class="fold-shadow">
+            <span class="fold fold--b"></span>
+          </span>
         </span>
         <span class="envelope__flap"><i></i></span>
-        <span class="seal"><b>B <em>&amp;</em> S</b></span>
+        <span class="seal"><b>B &amp; S</b></span>
       </button>
-
-      <p class="cover__names">Basim <em>&amp;</em> Shahada</p>
-      <p class="cover__hint">Tap to open</p>
+      <p class="cover__names">Basim &amp; Shahada</p>
+      <p class="cover__hint">Tap the envelope to open</p>
     </div>
   </div>
 
+  <!-- Main Invite Card -->
   <main class="invite-card">
-    <!-- Hero -->
-    <section class="hero reveal">
-      <div class="hero-text">
-        <p class="eyebrow">The wedding reception of</p>
-        <h1 class="couple-names">Basim<br />&amp;<br />Shahada</h1>
+    <section class="hero reveal side-characters">
+      <div class="char-side char-left">
+        <img src="assets/groom.png" alt="Basim" class="character-img" />
+      </div>
+
+      <div class="hero-center">
+        <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="eyebrow">With the grace of Allah, we are thrilled to invite you to the</p>
+        <p class="sub-eyebrow">Wedding ceremony of:</p>
+        <h1 class="couple-names">Basim<span class="amp">with</span>Shahada</h1>
         <p class="hero-date">Monday · 04 January 2027</p>
-        <p class="hero-venue">Royal Grand Convention Center , Kizhuparamb </p>
+        <p class="hero-time">5:00 PM – 8:30 PM</p>
+        <p class="hero-venue">Royal Grand Convention Center, Kizhuparamba</p>
       </div>
-      <div class="hero-photo">
-        <img src="assets/photo1.jpg" alt="Couple portrait" class="arch-img" />
-      </div>
-    </section>
 
-    <!-- Formal invitation -->
-    <section class="section reveal">
-      <div class="invite-frame">
-        <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
-        <span class="corner corner--bl"></span><span class="corner corner--br"></span>
-        <p class="invite-body">
-          <strong>Mr.Abdhu Rahman  &amp; Mrs. Ummu Kulsu</strong><br />
-          <strong>Mr.CV usman &amp; Mrs. Arifa </strong>
-        </p>
-        <div class="ornament"><svg><use href="#flourish"/></svg></div>
-        <p class="invite-body">
-          Cordially invite your esteemed presence<br />
-          with family on the auspicious occasion<br />
-          of the wedding celebrations of
-        </p>
-        <p class="invite-names">Basim<span class="invite-with">with</span>Shahada</p>
+      <div class="char-side char-right">
+        <img src="assets/bride.png" alt="Shahada" class="character-img" />
       </div>
     </section>
 
-    <!-- Celebrations -->
-    <section class="section reveal">
-      <p class="eyebrow">Save the dates</p>
-      <h2 class="section-title">The Celebrations</h2>
-      <div class="ornament"><svg><use href="#flourish"/></svg></div>
+    <hr class="divider" />
 
+    <!-- Family Invitation Message -->
+    <section class="section reveal">
+      <p class="invite-body">
+        <strong>Mr. CV Usman</strong> (S/o CV Muhammad Hajee) &amp; <strong>Mrs. Arifa M</strong> (D/o Ali Akber Hajee, Mundane)
+        cordially invite your esteemed presence and duas with family on the auspicious occasion of the wedding ceremony of our son
+      </p>
+      <p class="honoree-line">
+        <strong>Basim Usman</strong>
+        <span class="honoree-with">with</span>
+        <strong>Shahada</strong>, daughter of <strong>Mr. Abdu Rahman &amp; Mrs. Ummu Kulsu</strong>
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Ceremony Details -->
+    <section class="section reveal">
+      <p class="eyebrow">Save The Date</p>
       <div class="events-grid">
         <div class="event-box">
-          <p class="eyebrow">The reception</p>
-          <p class="event-day">Monday</p>
-          <div class="event-date"><small>January</small><b>29</b><small>2026</small></div>
-          <p class="event-time">5 PM TO 8:30 PM</p>
-          <p class="event-place">Royal Grand Convention Center </p>
-          <p class="address">Kizhuparamb</p>
+          <p class="eyebrow">Nikkah &amp; Wedding</p>
+          <h2>Monday</h2>
+          <p class="date-highlight">JANUARY <strong>04</strong> 2027</p>
+          <p class="time-highlight">5:00 PM – 8:30 PM</p>
+          <p class="address">Royal Grand Convention Center<br />Kizhuparamba</p>
           <div class="btn-row">
-            <a href="https://maps.app.goo.gl/445zvdw5FKtGnqhu5" target="_blank" rel="noopener" class="btn">VIEW MAP</a>
-            <p class="cal-label">Add to calendar</p>
-            <p class="cal-links">
-              <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+Reception&dates=20261229T113000Z/20261229T153000Z&location=Kozhikode" target="_blank" rel="noopener">Google</a>
-              &nbsp;·&nbsp;
-              <a download="reception.ics" href="data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ADTSTART:20261229T113000Z%0ADTEND:20261229T153000Z%0ASUMMARY:Wedding Reception%0ALOCATION:Kozhikode%0AEND:VEVENT%0AEND:VCALENDAR">Apple / Outlook</a>
-            </p>
+            <a
+              href="https://maps.app.goo.gl/445zvdw5FKtGnqhu5"
+              target="_blank"
+              rel="noopener"
+              class="btn"
+            >VIEW MAP</a>
           </div>
+          <p class="cal-label">Add to calendar</p>
+          <p class="cal-links">
+            <a
+              href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Basim+%26+Shahada+%E2%80%94+Wedding+Ceremony&dates=20270104T113000Z/20270104T150000Z&location=Royal+Grand+Convention+Center,+Kizhuparamba"
+              target="_blank"
+              rel="noopener"
+            >Google</a>
+            &nbsp;·&nbsp;
+            <a
+              download="Basim-Shahada-Wedding.ics"
+              href="data:text/calendar;charset=utf8,BEGIN:VCALENDAR%0AVERSION:2.0%0ABEGIN:VEVENT%0ADTSTART:20270104T113000Z%0ADTEND:20270104T150000Z%0ASUMMARY:Basim%20%26%20Shahada%20%E2%80%94%20Wedding%20Ceremony%0ALOCATION:Royal%20Grand%20Convention%20Center%2C%20Kizhuparamba%0AEND:VEVENT%0AEND:VCALENDAR"
+            >Apple / Outlook</a>
+          </p>
         </div>
+      </div>
+    </section>
 
-     =
+    <hr class="divider" />
 
     <!-- Countdown -->
     <section class="section reveal">
-      <p class="eyebrow">Counting down to the celebration</p>
-      <div class="countdown" id="countdown">
+      <p class="eyebrow">Counting Down To The Celebration</p>
+      <div class="countdown" id="countdown" data-target="2027-01-04T17:00:00+05:30">
         <div class="time-box"><span id="days">00</span><small>DAYS</small></div>
         <div class="time-box"><span id="hours">00</span><small>HOURS</small></div>
         <div class="time-box"><span id="minutes">00</span><small>MINUTES</small></div>
@@ -111,36 +125,30 @@
       </div>
     </section>
 
-    <!-- Closing -->
-    <section class="section closing reveal">
-      <img src="assets/photo2.jpg" alt="Couple together" class="arch-img small-arch" />
-      <p class="quote">And so, our forever begins</p>
-      <p class="invite-body"><em>Your presence and blessings<br />will make our day complete</em></p>
+    <hr class="divider" />
 
-      <div style="height:48px"></div>
-      <p class="eyebrow">With best compliments from</p>
-      <p class="family-list">Relatives &amp; Friends</p>
-      <div class="ornament"><svg><use href="#flourish"/></svg></div>
-
-      <div style="height:24px"></div>
-      <p class="eyebrow">Contact</p>
-      <p class="contact-name">[Contact name]</p>
-      <div class="pills">
-        <a class="pill" href="tel:+919000000000">00000 00000</a>
-        <a class="pill" href="tel:+919000000001">00000 00001</a>
-      </div>
-
-      <div class="seal-mini">Basim &amp;Shahada</div>
-      <p class="monogram">Basim &amp; Shahada</p>
-      <p class="footer-dates">29 · 12 · 2026 — 31 · 12 · 2026</p>
+    <!-- Closing Blessing -->
+    <section class="section reveal">
+      <p class="quote">And so, our forever begins, Insha'Allah</p>
+      <p class="blessing-note">
+        <em>Your presence, duas, and blessings<br />will make our day complete</em>
+      </p>
+      <p class="eyebrow compliments-label">With Best Compliments From</p>
+      <p class="compliments-from">Family, Relatives &amp; Friends</p>
+      <p class="monogram">B &amp; S</p>
+      <p class="final-script">Basim &amp; Shahada</p>
+      <p class="footer-dates">04 · 01 · 2027</p>
     </section>
   </main>
 
-  <button class="music" id="music" type="button" aria-label="Play music" aria-pressed="false">
-    <span class="music__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <!-- Floating Equalizer Music Button -->
+  <button type="button" class="music" id="musicBtn" aria-label="Toggle background music">
+    <span class="music__bars" aria-hidden="true">
+      <i></i><i></i><i></i><i></i>
+    </span>
   </button>
-  <audio id="bg-music" src="assets/music.mp3" loop preload="none"></audio>
 
+  <audio id="bg-music" src="assets/music.mp3" loop preload="none"></audio>
   <script src="script.js"></script>
 </body>
 </html>
