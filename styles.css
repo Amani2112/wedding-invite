@@ -242,10 +242,19 @@ body {
   margin: 0 0 10px;
 }
 
-.bismillah {
-  font-size: 24px;
-  color: var(--accent);
-  margin: 0 0 12px;
+.bismillah-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.bismillah-img {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  display: block;
+  mix-blend-mode: multiply;
 }
 
 .sub-eyebrow {
@@ -355,6 +364,10 @@ body {
 
   .character-img {
     max-width: 130px;
+  }
+
+  .bismillah-img {
+    max-width: 220px;
   }
 }
 

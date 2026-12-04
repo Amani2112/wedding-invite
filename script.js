@@ -56,10 +56,12 @@ const openBtn = document.getElementById("openEnvelope") || document.getElementBy
 
 function revealInvitation() {
   if (!cover || cover.classList.contains("cover--hidden")) return;
+  window.scrollTo({ top: 0, behavior: "instant" });
   cover.classList.add("cover--opening");
   startMusic();
 
   setTimeout(() => {
+    window.scrollTo({ top: 0, behavior: "instant" });
     cover.classList.add("cover--hidden");
     revealElements.forEach((el) => {
       if (el.getBoundingClientRect().top < window.innerHeight * 0.95) {
