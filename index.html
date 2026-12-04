@@ -3,20 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wedding Invitation</title>
+  <title>TK &amp; VK — Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Envelope Cover -->
+  <div class="cover" id="cover">
+    <div class="cover__inner">
+      <p class="eyebrow cover__eyebrow">You are invited</p>
+
+      <button class="envelope" id="open" type="button" aria-label="Open the invitation">
+        <span class="envelope__back"></span>
+        <span class="envelope__letter">
+          <span class="letter__names">TK <em>&amp;</em> VK</span>
+          <span class="letter__date">29 · 12 · 2026</span>
+        </span>
+        <span class="envelope__front">
+          <span class="fold fold--l"></span>
+          <span class="fold fold--r"></span>
+          <span class="fold-shadow"><span class="fold fold--b"></span></span>
+        </span>
+        <span class="envelope__flap"><i></i></span>
+        <span class="seal"><b>TK<em>&amp;</em>VK</b></span>
+      </button>
+
+      <p class="cover__names">TK <em>&amp;</em> VK</p>
+      <p class="cover__hint">Tap to open</p>
+    </div>
+  </div>
+
   <main class="invite-card">
     <!-- Hero Section -->
-    <section class="hero">
+    <section class="hero reveal">
       <div class="hero-text">
         <p class="eyebrow">THE WEDDING RECEPTION OF</p>
-        <h1 class="couple-names">tk  &amp; vk </h1>
-        <p class="hero-date">Sunday, December 29, 2026</p>
+        <h1 class="couple-names">TK &amp; VK</h1>
+        <p class="hero-date">Tuesday, December 29, 2026</p>
         <p class="hero-venue">Grand Auditorium · Kozhikode</p>
       </div>
       <div class="hero-photo">
@@ -24,26 +49,26 @@
       </div>
     </section>
 
-    <hr class="divider" />
+    <hr class="divider reveal" />
 
     <!-- Formal Invitation -->
-    <section class="section">
+    <section class="section reveal">
       <p class="eyebrow">INVITATION</p>
       <p class="invite-body">
         Together with their parents,<br />
-        <strong>Mr. &amp; Mrs. <div jamal="" tk=""></div></strong> and <strong>Mr. &amp; Mrs. <div kunjappu="kalyani"></div></strong>,<br />
+        <strong>Mr. Jamal TK &amp; Mrs. [Name]</strong> and <strong>Mr. Kunjappu &amp; Mrs. Kalyani</strong>,<br />
         cordially invite you and your family to grace the joyous occasion of their wedding celebrations.
       </p>
     </section>
 
-    <hr class="divider" />
+    <hr class="divider reveal" />
 
     <!-- Celebrations & Schedule -->
-    <section class="section events-grid">
+    <section class="section events-grid reveal">
       <div class="event-box">
         <p class="eyebrow">THE RECEPTION</p>
         <h2>Evening Celebration</h2>
-        <p><strong>Sunday, Dec 29, 2026</strong><br />5:00 PM – 9:00 PM</p>
+        <p><strong>Tuesday, Dec 29, 2026</strong><br />5:00 PM – 9:00 PM</p>
         <p class="address">Grand Auditorium, Kallai Road, Kozhikode</p>
         <div class="btn-row">
           <a href="https://maps.google.com/?q=Kozhikode" target="_blank" rel="noopener" class="btn">VIEW MAP</a>
@@ -54,7 +79,7 @@
       <div class="event-box">
         <p class="eyebrow">THE WEDDING</p>
         <h2>Muhurtham Ceremony</h2>
-        <p><strong>Tuesday, Dec 31, 2026</strong><br />10:30 AM – 11:30 AM</p>
+        <p><strong>Thursday, Dec 31, 2026</strong><br />10:30 AM – 11:30 AM</p>
         <p class="address">Traditional Convention Center, Malappuram</p>
         <div class="btn-row">
           <a href="https://maps.google.com/?q=Malappuram" target="_blank" rel="noopener" class="btn">VIEW MAP</a>
@@ -62,10 +87,10 @@
       </div>
     </section>
 
-    <hr class="divider" />
+    <hr class="divider reveal" />
 
     <!-- Countdown -->
-    <section class="section">
+    <section class="section reveal">
       <p class="eyebrow">COUNTING DOWN TO THE CELEBRATION</p>
       <div class="countdown" id="countdown">
         <div class="time-box"><span id="days">00</span><small>DAYS</small></div>
@@ -75,10 +100,10 @@
       </div>
     </section>
 
-    <hr class="divider" />
+    <hr class="divider reveal" />
 
     <!-- Closing & Credits -->
-    <section class="section closing">
+    <section class="section closing reveal">
       <img src="assets/photo2.jpg" alt="Couple Together" class="arch-img small-arch" />
       <p class="quote">"Two hearts, one journey — we can't wait to celebrate with you."</p>
       <p class="eyebrow">WITH BEST COMPLIMENTS FROM</p>
@@ -86,10 +111,15 @@
       <p class="contacts">
         RSVP / Contact: <a href="tel:+919000000000">+91 90000 00000</a>
       </p>
-      <div class="monogram">B &amp; G</div>
+      <div class="monogram">TK &amp; VK</div>
       <p class="footer-dates">29 · 12 · 2026 — 31 · 12 · 2026</p>
     </section>
   </main>
+
+  <button class="music" id="music" type="button" aria-label="Play music" aria-pressed="false">
+    <span class="music__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <audio id="bg-music" src="assets/music.mp3" loop preload="none"></audio>
 
   <script src="script.js"></script>
 </body>

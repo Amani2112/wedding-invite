@@ -1,4 +1,4 @@
-// Set your target wedding date & time (IST +05:30)
+// Countdown timer (IST +05:30)
 const weddingDate = new Date("2026-12-29T17:00:00+05:30").getTime();
 
 function updateCountdown() {
@@ -10,11 +10,75 @@ function updateCountdown() {
   const minutes = Math.floor((distance / (1000 * 60)) % 60);
   const seconds = Math.floor((distance / 1000) % 60);
 
-  document.getElementById("days").textContent = String(days).padStart(2, "0");
-  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
-  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
-  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+  const daysEl = document.getElementById("days");
+  const hoursEl = document.getElementById("hours");
+  const minutesEl = document.getElementById("minutes");
+  const secondsEl = document.getElementById("seconds");
+
+  if (daysEl) daysEl.textContent = String(days).padStart(2, "0");
+  if (hoursEl) hoursEl.textContent = String(hours).padStart(2, "0");
+  if (minutesEl) minutesEl.textContent = String(minutes).padStart(2, "0");
+  if (secondsEl) secondsEl.textContent = String(seconds).padStart(2, "0");
 }
 
 updateCountdown();
 setInterval(updateCountdown, 1000);
+
+// Scroll-triggered fade-in animation
+const revealElements = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("active");
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
+
+revealElements.forEach((el) => observer.observe(el));
+
+// Tap-to-open envelope transition
+const cover = document.getElementById("cover");
+const openBtn = document.getElementById("open");
+
+function revealInvitation() {
+  if (!cover || cover.classList.contains("cover--hidden")) return;
+  cover.classList.add("cover--opening");
+
+  // Trigger reveal on elements already visible right as the cover opens
+  setTimeout(() => {
+    cover.classList.add("cover--hidden");
+    revealElements.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.95) {
+        el.classList.add("active");
+      }
+    });
+  }, 850);
+}
+
+openBtn?.addEventListener("click", revealInvitation);
+cover?.addEventListener("click", (e) => {
+  if (e.target === cover) revealInvitation();
+});
+
+// Music equalizer toggle
+const musicBtn = document.getElementById("music");
+const bgMusic = document.getElementById("bg-music");
+
+musicBtn?.addEventListener("click", () => {
+  const isPlaying = musicBtn.classList.toggle("is-playing");
+  musicBtn.setAttribute("aria-pressed", String(isPlaying));
+  musicBtn.setAttribute("aria-label", isPlaying ? "Pause music" : "Play music");
+
+  if (bgMusic && bgMusic.getAttribute("src")) {
+    if (isPlaying) {
+      bgMusic.play().catch(() => {});
+    } else {
+      bgMusic.pause();
+    }
+  }
+});
