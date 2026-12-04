@@ -28,7 +28,7 @@ body {
   background-color: var(--bg);
   color: var(--text);
   font-family: "Cormorant Garamond", Georgia, serif;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 /* Envelope Cover */
@@ -229,8 +229,10 @@ body {
   margin: 0 auto;
   background: var(--card);
   border: 1px solid var(--border);
-  box-shadow: 0 12px 36px rgba(46, 38, 32, 0.06);
-  padding: 40px 28px;
+  outline: 1px solid rgba(154, 123, 79, 0.25);
+  outline-offset: -10px;
+  box-shadow: 0 14px 40px rgba(46, 38, 32, 0.07);
+  padding: 46px 32px;
 }
 
 .eyebrow {
@@ -246,7 +248,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 
 .bismillah-img {
@@ -284,10 +286,10 @@ body {
 
 .couple-names {
   font-family: "Great Vibes", cursive;
-  font-size: clamp(36px, 5vw, 54px);
+  font-size: clamp(38px, 5.2vw, 56px);
   font-weight: 400;
   color: var(--text);
-  margin: 8px 0;
+  margin: 8px 0 6px;
   line-height: 1.2;
 }
 
@@ -297,7 +299,30 @@ body {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-style: italic;
   font-size: 0.48em;
-  color: var(--muted);
+  color: var(--accent);
+}
+
+.flourish {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 180px;
+  margin: 6px auto 12px;
+  color: var(--accent);
+  font-size: 11px;
+}
+
+.flourish::before,
+.flourish::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(154, 123, 79, 0.55));
+}
+
+.flourish::after {
+  background: linear-gradient(to left, transparent, rgba(154, 123, 79, 0.55));
 }
 
 .hero-date {
@@ -349,21 +374,22 @@ body {
   }
 
   .invite-card {
-    padding: 24px 14px;
+    padding: 28px 16px;
+    outline-offset: -6px;
   }
 
   .hero.side-characters {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
     gap: 10px;
+  }
+
+  .char-side {
+    display: none;
   }
 
   .hero-center {
     grid-column: 1 / -1;
     order: -1;
-  }
-
-  .character-img {
-    max-width: 130px;
   }
 
   .bismillah-img {
@@ -372,11 +398,22 @@ body {
 }
 
 .divider {
-  border: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 36px auto;
+  width: 78%;
+  color: var(--accent);
+  font-size: 11px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
   height: 1px;
   background: var(--border);
-  margin: 34px auto;
-  width: 80%;
 }
 
 .section {
@@ -410,7 +447,7 @@ body {
 
 .event-box {
   border: 1px solid var(--border);
-  padding: 26px 20px;
+  padding: 28px 22px;
   background: #fffdf9;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -448,19 +485,20 @@ body {
 
 .btn {
   display: inline-block;
-  padding: 9px 18px;
+  padding: 9px 20px;
   background: var(--accent);
   color: #fff;
   text-decoration: none;
   font-family: "Montserrat", sans-serif;
   font-size: 11px;
   letter-spacing: 1.5px;
+  border-radius: 2px;
   transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(154, 123, 79, 0.25);
+  box-shadow: 0 6px 16px rgba(154, 123, 79, 0.28);
 }
 
 .cal-label {
